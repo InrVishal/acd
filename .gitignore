@@ -1,4 +1,9 @@
-node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
 dist/
-*.tsbuildinfo
+.venv/
 .DS_Store
